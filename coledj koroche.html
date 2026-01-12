@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>EduCollege Portal</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f6fb;
+    color: #222;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1e88e5;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+section {
+    padding: 120px 40px 60px;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+.hero {
+    background: #bbdefb;
+    text-align: center;
+    padding: 160px 40px 100px;
+}
+
+.news-grid, .teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+select {
+    padding: 8px;
+    margin-right: 10px;
+}
+
+details {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div><b>EduCollege</b></div>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#news">Новости</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#teachers">Преподаватели</a>
+        <a href="#subjects">Дисциплины</a>
+        <a href="#about">О колледже</a>
+    </nav>
+</header>
+
+<!-- Главная -->
+<section id="home" class="hero">
+    <h1>Добро пожаловать в EduCollege</h1>
+    <p>Учебное веб-приложение колледжа</p>
+</section>
+
+<!-- Новости -->
+<section id="news">
+    <h2>Новости колледжа</h2>
+    <div class="news-grid">
+        <div class="card">
+            <h3>Начало учебного года</h3>
+            <p>01.09.2026</p>
+            <p>Поздравляем студентов с началом учебного года.</p>
+        </div>
+        <div class="card">
+            <h3>День открытых дверей</h3>
+            <p>15.09.2026</p>
+            <p>Приглашаем абитуриентов и родителей.</p>
+        </div>
+        <div class="card">
+            <h3>Обновление расписания</h3>
+            <p>20.09.2026</p>
+            <p>Актуальное расписание уже доступно.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Расписание -->
+<section id="schedule">
+    <h2>Расписание занятий</h2>
+    <select>
+        <option>Выберите курс</option>
+        <option>1 курс</option>
+        <option>2 курс</option>
+    </select>
+    <select>
+        <option>Выберите группу</option>
+        <option>ИС-21</option>
+        <option>ИС-22</option>
+    </select>
+
+    <table>
+        <tr>
+            <th>День</th>
+            <th>Предмет</th>
+            <th>Преподаватель</th>
+            <th>Кабинет</th>
+        </tr>
+        <tr>
+            <td>Понедельник</td>
+            <td>МДК 2.2</td>
+            <td>Иванов И.И.</td>
+            <td>305</td>
+        </tr>
+    </table>
+</section>
+
+<!-- Преподаватели -->
+<section id="teachers">
+    <h2>Преподаватели</h2>
+    <div class="teacher-grid">
+        <div class="card">
+            <h3>Иванов Иван Иванович</h3>
+            <p>Преподаватель МДК</p>
+            <p>Email: ivanov@college.ru</p>
+        </div>
+        <div class="card">
+            <h3>Петров Петр Петрович</h3>
+            <p>Преподаватель программирования</p>
+            <p>Email: petrov@college.ru</p>
+        </div>
+    </div>
+</section>
+
+<!-- Дисциплины -->
+<section id="subjects">
+    <h2>Дисциплины</h2>
+
+    <details>
+        <summary>МДК 2.2</summary>
+        <p>Инструментальные средства разработки программного обеспечения.</p>
+    </details>
+
+    <details>
+        <summary>Программирование</summary>
+        <p>Основы алгоритмов и языка Java.</p>
+    </details>
+</section>
+
+<!-- О колледже -->
+<section id="about">
+    <h2>О колледже</h2>
+    <p>
+Колледж осуществляет подготовку специалистов в области информационных технологий.
+        Миссия колледжа — качественное и современное образование.
+    </p>
+    <p>
+        Адрес: г. Город, ул. Примерная, 1<br>
+        Телефон: +7 (000) 000-00-00
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 EduCollege Portal</p>
+</footer>
+
+</body>
+</html>
